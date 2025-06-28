@@ -1,0 +1,43 @@
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+
+# macOS
+*.DS_Store
+
+# IDEs/editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Logs
+*.log
+
+# Build directories
+dist/
+build/
+
+# Environment files
+.env
+env
+.env.*
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+##Zip files
+Blood Cell Images.zip
